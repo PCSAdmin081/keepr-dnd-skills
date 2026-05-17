@@ -1,0 +1,34 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "keepr-dnd-skills",
+  "owner": {
+    "name": "Keepr / NoteKeepr"
+  },
+  "metadata": {
+    "description": "Claude Code skill pack for D&D / TTRPG content creators, indie publishers, and brand-led shops. Brand-voiced product listing writer, content strategist (topic generation), brand-voice guardrails, and Pinterest pin designer — all tuned for the premium TTRPG audience. MIT licensed. Maintained by the team behind Keepr (Shopify) and NoteKeepr (Etsy)."
+  },
+  "plugins": [
+    {
+      "name": "keepr-dnd-skills",
+      "source": "./",
+      "description": "Drop-in skills for D&D / TTRPG brands: listing writer, content strategist, brand voice, Pinterest pin designer.",
+      "author": {
+        "name": "Keepr",
+        "url": "https://keepr-6272.myshopify.com"
+      },
+      "category": "marketing",
+      "homepage": "https://github.com/PCSAdmin081/keepr-dnd-skills",
+      "keywords": [
+        "dnd",
+        "ttrpg",
+        "dungeons-and-dragons",
+        "ecommerce",
+        "etsy",
+        "shopify",
+        "content-strategy",
+        "brand-voice",
+        "pinterest"
+      ]
+    }
+  ]
+}
